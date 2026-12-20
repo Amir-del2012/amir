@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAEKWONDO — Путь чемпиона</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: #101010;
+  color: white;
+}
+header {
+  background: #080808;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #ff3030;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+nav a:hover { color: #ff3030; }
+.hero {
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+  linear-gradient(90deg, #000 15%, #000b 55%, transparent),
+  url('https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=1600&q=85')
+  center/cover;
+}
+.hero-content { max-width: 600px; }
+.hero h1 {
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+.hero h1 span { color: #ff3030; }
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #e92727;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.btn:hover { background: #bd1717; }
+section { padding: 75px 9%; }
+.section-title {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.section-title span { color: #ff3030; }
+.about {
+  text-align: center;
+  background: #181818;
+}
+.about p {
+  max-width: 850px;
+  margin: auto;
+  color: #ccc;
+  line-height: 1.9;
+  font-size: 17px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+.card {
+  background: #202020;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .3s;
+}
+.card:hover { transform: translateY(-7px); }
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+.card-content { padding: 22px; }
+.card h3 {
+  color: #ff4545;
+  margin-bottom: 12px;
+}
+.card p {
+  color: #ccc;
+  line-height: 1.6;
+}
+.belts { background: #181818; }
+.belt {
+  padding: 17px;
+  margin: 12px auto;
+  max-width: 650px;
+  border-radius: 5px;
+  color: #111;
+  font-weight: bold;
+  text-align: center;
+}
+.white { background: white; }
+.yellow { background: #ffe000; }
+.green { background: #23b94b; }
+.blue { background: #2785ef; }
+.red { background: #e62b2b; color: white; }
+.black { background: #050505; color: white; border: 1px solid white; }
+.contact {
+  text-align: center;
+}
+.contact p {
+  color: #ccc;
+  margin: 15px;
+}
+footer {
+  text-align: center;
+  background: #050505;
+  padding: 25px;
+  color: #888;
+}
+@media(max-width:650px) {
+  header { flex-direction: column; gap: 18px; }
+  nav a { margin: 0 6px; font-size: 12px; }
+  .hero { min-height: 500px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🥋 TAEKWONDO</div>
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#about">О спорте</a>
+    <a href="#belts">Пояса</a>
+    <a href="#training">Тренировки</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>ПУТЬ <span>ЧЕМПИОНА</span></h1>
+    <p>
+      Тхэквондо — это не просто боевое искусство.
+      Это сила, дисциплина, уважение и уверенность в себе.
+      Начни свой путь к победе!
+    </p>
+    <a href="#about" class="btn">УЗНАТЬ БОЛЬШЕ</a>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">Что такое <span>тхэквондо?</span></h2>
+  <p>
+    Тхэквондо — корейское боевое искусство и олимпийский вид спорта.
+    Его главная особенность — разнообразные удары ногами,
+    быстрота, точность и отличная физическая подготовка.
+    Тхэквондо развивает силу, гибкость, выносливость,
+    самоконтроль и уважение к окружающим.
+  </p>
+</section>
+
+<section id="training">
+  <h2 class="section-title">Наши <span>тренировки</span></h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=700&q=80">
+      <div class="card-content">
+        <h3>Техника ударов</h3>
+        <p>Изучение ударов руками и ногами, развитие скорости и точности.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=80">
+      <div class="card-content">
+        <h3>Физическая подготовка</h3>
+        <p>Развитие силы, гибкости, выносливости и координации.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=700&q=80">
+      <div class="card-content">
+        <h3>Соревнования</h3>
+        <p>Проверка своих навыков, получение опыта и стремление к победе.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="belts" id="belts">
+  <h2 class="section-title">Система <span>поясов</span></h2>
+  <div class="belt white">БЕЛЫЙ — Начало пути</div>
+  <div class="belt yellow">ЖЁЛТЫЙ — Первые знания</div>
+  <div class="belt green">ЗЕЛЁНЫЙ — Развитие навыков</div>
+  <div class="belt blue">СИНИЙ — Рост мастерства</div>
+  <div class="belt red">КРАСНЫЙ — Высокий уровень</div>
+  <div class="belt black">ЧЁРНЫЙ — Мастерство</div>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">СТАНЬ <span>ЧЕМПИОНОМ!</span></h2>
+  <p>Каждый чемпион когда-то был новичком.</p>
+  <p>Тренируйся. Развивайся. Побеждай!</p>
+  <a href="#home" class="btn">НАЧАТЬ ПУТЬ</a>
+</section>
+
+<footer>
+  © 2026 TAEKWONDO | Сила. Дисциплина. Уважение.
+</footer>
+
+</body>
+</html>
